@@ -1,0 +1,28 @@
+#funcionpara crear un grupo
+
+def registrar_grupo(nombre_grupo,numero_integrantes):
+    integrantes=[]
+    print(f"Grupo Creado: {nombre_grupo}")
+    for _ in range(numero_integrantes):
+        integrante={
+            "nombre":input("digita el nombre del integrante: "),
+            "correo":input("digita el correo del integrante: "),
+            "contraseña":input("digita la contraseña del integrante: ")
+        }
+        integrantes.append(integrante)
+    return integrantes 
+
+#funcion para evaluar un grupo
+def evalaur_grupo(integrantes,notas_eficiencia,notas_estabilidad,notas_modelo):
+    promedio_eficiencia=sum(notas_eficiencia)/len(notas_eficiencia)
+    promedio_estabilidad=sum(notas_estabilidad)/len(notas_estabilidad)
+    promedio_modelo=sum(notas_modelo)/len(notas_modelo)
+
+    nota_final=0.8*promedio_estabilidad+0.1*promedio_eficiencia+0.1*promedio_modelo
+    return nota_final
+
+    
+    
+    
+    
+    
